@@ -215,13 +215,13 @@ section{padding:84px 0 12px}
 .fac:hover .pic img{transform:scale(1.04)}
 
 /* bgm */
-.bgm{position:fixed; right:16px; bottom:16px; z-index:30; display:flex; align-items:center; gap:8px;
+.bgm{position:fixed; left:16px; bottom:16px; z-index:30; display:flex; align-items:center; gap:8px;
   padding:10px 14px; border-radius:999px; border:1px solid var(--gold-dim); background:rgba(18,14,11,.85);
   color:var(--gold); font-family:var(--mincho); font-size:.8rem; letter-spacing:.18em; cursor:pointer; backdrop-filter:blur(6px)}
 .bgm .bgm-ico{font-size:1rem}
 .bgm[aria-pressed="true"]{background:var(--shu-dim); color:#f6e7da; border-color:var(--shu)}
 .bgm[aria-pressed="true"] .bgm-ico{animation:pulse 1.2s ease-in-out infinite}
-@media (max-width:520px){.bgm{padding:8px 12px; font-size:.72rem; right:10px; bottom:10px}}
+@media (max-width:520px){.bgm{padding:8px 12px; font-size:.72rem; left:10px; bottom:10px}}
 @media (prefers-reduced-motion:reduce){
   .hero-bg{animation:none}
   .fuda,.die,.hf,.env-hint{animation:none}
